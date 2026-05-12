@@ -1,4 +1,4 @@
 ecdsa>=0.1
 rlp>=1.0
 leveldb==0.194
-pytest==5.1.0
+pytest==9.0.3
